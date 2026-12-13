@@ -10,7 +10,7 @@
   <a href="https://github.com/ryu49th/ryu49th/blob/HEAD/cer.pdf"><img alt="Certificates (PDF)" src="https://img.shields.io/badge/Certificates-PDF-30363d?style=for-the-badge"></a>
 </p>
 
-I'm **Thanunnop "Ryu" Chukiattakul**, a Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn University (GPAX 3.7). I've reached the podium at robot competitions in Beijing and Seoul, and these days I build whole robot systems: firmware, motion planning and state estimation, and the apps people use to talk to them.
+I'm **Thanunnop "Ryu" Chukiattakul**, a Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn University (GPAX 3.7). I've reached the podium at robot competitions in Beijing and Seoul and competed at **RoboCup 2026** in Incheon. These days I build whole robot systems: firmware, motion planning and state estimation, and the apps people use to talk to them.
 
 - 🤖 Manipulation on **Walkie**, EIC Chula's RoboCup@Home robot
 - 🌬️ Led the firmware for **AirRaiKorDee**, an air purifier whose head turns to scan the room
@@ -30,7 +30,7 @@ I'm **Thanunnop "Ryu" Chukiattakul**, a Computer Engineering & Digital Technolog
 ### 🤖 [Walkie](https://github.com/EIC-Robocup/walkie-ros)
 **RoboCup@Home robot · EIC Chula · 2026**
 
-Manipulation for a home service robot: a mobile base with a lift and two OpenArm arms.
+Manipulation for a home service robot: a mobile base with a lift and two OpenArm arms. We competed at **RoboCup 2026** in Incheon, Korea, in the RoboCup@Home Open Platform League ([certificate](https://ryu49th.github.io/assets/img/robocup-2026-certificate.webp)).
 
 - **MoveIt 2** for both arms: planning, waypoint motion and named poses
 - **ros2_control** controllers with gravity compensation and grasp detection
@@ -116,6 +116,7 @@ Also: Playwright for testing, and Fusion 360 and 3D printing for hardware.
 
 | | Result | Competition | Where |
 | :-: | :--- | :--- | :--- |
+| 🌏 | **Competitor**, RoboCup@Home Open Platform League ([certificate](https://ryu49th.github.io/assets/img/robocup-2026-certificate.webp)) | RoboCup 2026 | Incheon, South Korea |
 | 🥇 | **First Prize**, Mini Sumo Auto Senior | RoboChallenge 2024 | Beijing, China |
 | 🥉 | **Bronze Medal**, Mini Sumo RC | RoboChallenge 2024 | Beijing, China |
 | 🥈 | **1st Runner-Up**, AI Line Tracing | World Robot League Festival 2024 | Seoul, South Korea |
